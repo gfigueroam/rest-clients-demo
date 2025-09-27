@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: rest-clients-demo
+rest-client:
+  url: "https://jsonplaceholder.typicode.com"
